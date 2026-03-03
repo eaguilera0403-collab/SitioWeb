@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>VIKINGOS</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap" rel="stylesheet">
+
+<style>
+body{
+    margin:0;
+    font-family:'Bebas Neue', sans-serif;
+    background:url("Imagenes/vikingos.png") center/cover no-repeat;
+    color:white;
+    text-align:center;
+}
+
+.capa{
+    background:rgba(0,0,0,0.75);
+    min-height:100vh;
+    padding:40px 20px;
+}
+
+#check{ display:none; }
+
+.btn-hamburguesa{
+    display:block;
+    font-size:30px;
+    cursor:pointer;
+    background:#b22222;
+    color:white;
+    padding:10px;
+    width:50px;
+    margin:10px auto;
+}
+
+nav{
+    display:none;
+    background:rgba(0,0,0,0.9);
+    padding:15px;
+}
+
+nav a{
+    display:block;
+    color:white;
+    text-decoration:none;
+    padding:10px;
+}
+
+#check:checked ~ nav{
+    display:block;
+}
+
+header{
+    font-size:48px;
+    letter-spacing:4px;
+}
+
+.card{
+    background:rgba(255,255,255,0.1);
+    padding:20px;
+    margin:20px auto;
+    max-width:600px;
+}
+
+.heroes{
+    background:rgba(178,34,34,0.3);
+    padding:20px;
+    margin:20px auto;
+    max-width:600px;
+}
+
+.back{
+    display:inline-block;
+    margin-top:30px;
+    padding:12px 25px;
+    background:#b22222;
+    color:white;
+    text-decoration:none;
+}
+</style>
+</head>
+
+<body>
+<div class="capa">
+
+<input type="checkbox" id="check">
+<label for="check" class="btn-hamburguesa">☰</label>
+
+<nav>
+<a href="index.html">Inicio</a>
+<a href="seccion1.html">Caballeros</a>
+<a href="seccion2.html">Vikingos</a>
+<a href="seccion3.html">Samuráis</a>
+</nav>
+
+<header>VIKINGOS</header>
+
+<div class="card">
+<b>DESCRIPCIÓN</b><br>
+Se basan en fuerza y agresividad.
+</div>
+
+<div class="card">
+<b>DATOS</b><br>
+• Combate salvaje <br>
+• Ataques pesados <br>
+• Alta resistencia
+</div>
+
+<div class="heroes">
+<b>HÉROES</b><br><br>
+Raider <br>
+Warlord <br>
+Berserker <br>
+Valkyrie <br>
+Highlander <br>
+Shaman <br>
+Jormungandr <br>
+Varangian Guard
+</div>
+
+<a href="index.html" class="back">VOLVER</a>
+
+</div>
+</body>
+</html>

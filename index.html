@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>MENÚ</title>
+
+<!-- GOOGLE FONT ÉPICA -->
+<link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700&display=swap" rel="stylesheet">
+
+<style>
+
+body{
+    margin:0;
+    font-family: Arial, sans-serif;
+    background:#e5e5e5;
+}
+
+/* CONTENEDOR TIPO CELULAR */
+.contenedor{
+    width:313px;
+    height:650px;
+    margin:30px auto;
+    position:relative;
+    overflow:hidden;
+    border:3px solid #aaa;
+}
+
+/* FONDO */
+.fondo{
+    position:absolute;
+    width:100%;
+    height:100%;
+    object-fit:cover;
+}
+
+/* TÍTULO FOR HONOR */
+.titulo{
+    position:absolute;
+    top:25px;
+    width:100%;
+    text-align:center;
+    font-family:'Cinzel Decorative', serif;
+    font-size:38px;
+    color:white;
+    letter-spacing:4px;
+    text-shadow: 2px 2px 8px black;
+}
+
+/* ENCABEZADO */
+.encabezado{
+    position:absolute;
+    top:100px;
+    width:100%;
+    text-align:center;
+}
+
+.encabezado img{
+    width:260px;
+}
+
+/* BOTONES */
+.boton{
+    position:absolute;
+    left:50%;
+    transform:translateX(-50%);
+    width:230px;
+}
+
+.boton img{
+    width:100%;
+}
+
+/* POSICIÓN DE BOTONES */
+.btn1{ top:240px; }
+.btn2{ top:310px; }
+.btn3{ top:380px; }
+
+/* REDES */
+.redes{
+    position:absolute;
+    bottom:25px;
+    width:100%;
+    text-align:center;
+}
+
+.redes img{
+    width:45px;
+    margin:0 15px;
+}
+
+a{
+    text-decoration:none;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="contenedor">
+
+    <!-- FONDO -->
+    <img src="Imagenes/indice.png" class="fondo">
+
+    <!-- TÍTULO -->
+    <div class="titulo">
+        FOR HONOR
+    </div>
+
+    <!-- ENCABEZADO -->
+    <div class="encabezado">
+        <img src="Imagenes/encabezado.png">
+    </div>
+
+    <!-- BOTONES -->
+    <a href="seccion1.html" class="boton btn1">
+        <img src="Imagenes/Seccion1.png">
+    </a>
+
+    <a href="seccion2.html" class="boton btn2">
+        <img src="Imagenes/Seccion2.png">
+    </a>
+
+    <a href="seccion3.html" class="boton btn3">
+        <img src="Imagenes/Seccion3.png">
+    </a>
+
+    <!-- REDES -->
+    <div class="redes">
+        <a href="https://www.youtube.com" target="_blank">
+            <img src="Imagenes/YT.png">
+        </a>
+
+        <a href="https://wa.me/" target="_blank">
+            <img src="Imagenes/WSP.png">
+        </a>
+
+        <a href="https://www.x.com" target="_blank">
+            <img src="Imagenes/X.png">
+        </a>
+    </div>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>SAMURÁIS</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;700&display=swap" rel="stylesheet">
+
+<style>
+body{
+    margin:0;
+    font-family:'Noto Serif JP', serif;
+    background:url("Imagenes/samurai.png") center/cover no-repeat;
+    color:white;
+    text-align:center;
+}
+
+.capa{
+    background:rgba(0,0,0,0.75);
+    min-height:100vh;
+    padding:40px 20px;
+}
+
+#check{ display:none; }
+
+.btn-hamburguesa{
+    display:block;
+    font-size:30px;
+    cursor:pointer;
+    background:#2e8b57;
+    color:white;
+    padding:10px;
+    width:50px;
+    margin:10px auto;
+}
+
+nav{
+    display:none;
+    background:rgba(0,0,0,0.9);
+    padding:15px;
+}
+
+nav a{
+    display:block;
+    color:white;
+    text-decoration:none;
+    padding:10px;
+}
+
+#check:checked ~ nav{
+    display:block;
+}
+
+header{
+    font-size:42px;
+    letter-spacing:6px;
+}
+
+.card{
+    background:rgba(255,255,255,0.1);
+    padding:20px;
+    margin:20px auto;
+    max-width:600px;
+}
+
+.heroes{
+    background:rgba(46,139,87,0.3);
+    padding:20px;
+    margin:20px auto;
+    max-width:600px;
+}
+
+.back{
+    display:inline-block;
+    margin-top:30px;
+    padding:12px 25px;
+    background:#2e8b57;
+    color:white;
+    text-decoration:none;
+}
+</style>
+</head>
+
+<body>
+<div class="capa">
+
+<input type="checkbox" id="check">
+<label for="check" class="btn-hamburguesa">☰</label>
+
+<nav>
+<a href="index.html">Inicio</a>
+<a href="seccion1.html">Caballeros</a>
+<a href="seccion2.html">Vikingos</a>
+<a href="seccion3.html">Samuráis</a>
+</nav>
+
+<header>SAMURÁIS</header>
+
+<div class="card">
+<b>DESCRIPCIÓN</b><br>
+Destacan por velocidad y precisión.
+</div>
+
+<div class="card">
+<b>DATOS</b><br>
+• Combate técnico <br>
+• Ataques rápidos <br>
+• Estrategia
+</div>
+
+<div class="heroes">
+<b>HÉROES</b><br><br>
+Kensei <br>
+Shugoki <br>
+Orochi <br>
+Nobushi <br>
+Shinobi <br>
+Aramusha <br>
+Hitokiri <br>
+Kyoshin
+</div>
+
+<a href="index.html" class="back">VOLVER</a>
+
+</div>
+</body>
+</html>
